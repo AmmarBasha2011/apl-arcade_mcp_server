@@ -1,20 +1,20 @@
 {
-  "name": "arcade_mcp_server",
-  "package": "arcade-mcp-server",
-  "version": "1.0.0",
-  "title": "مكتبة arcade_mcp_server — مكتبة arcade_mcp_server للغة APL للغة APL",
-  "description": "مكتبة arcade_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة arcade_mcp_server.",
-  "entry": "arcade_mcp_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arcade-mcp-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arcade_mcp_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arcade_mcp_server"
+ "name": "arcade_mcp_server",
+ "package": "arcade-mcp-server",
+ "version": "1.0.0",
+ "title": "مكتبة arcade_mcp_server للغة APL",
+ "description": "مكتبة arcade_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة arcade_mcp_server.",
+ "entry": "arcade_mcp_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arcade-mcp-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arcade_mcp_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arcade_mcp_server"
 }
